@@ -134,7 +134,7 @@ The project includes:
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/tashfairbelim/simple-linear-regression.git
+(https://github.com/capibara-codes/ML_activity.git)
 ```
 
 ## Step 2: Install Required Libraries
@@ -148,7 +148,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 Open the notebook file in Jupyter Notebook or VS Code and run all cells.
 
 ```bash
-Simple_Linear_Regression_MiniProject.ipynb
+linear_regression.ipynb
 ```
 
 ---
